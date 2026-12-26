@@ -42,8 +42,20 @@ Python (pandas, matplotlib, geopandas), Jupyter Notebook
 
 ---
 
-# Projet 3 - Dashboard interactif ou mini pipeline ETL
+# [Projet 3 - Marché immobilier en Ille-et-Vilaine : dashboard Power BI](https://github.com/lyhoundji/Portfolio/tree/main/Projet3)
 
 ![Bannière du projet](banners/projet3_banner.png)
 
+## Mise en situation
 
+L'analyse du projet 2 a donné à l'agence rennaise une vue d'ensemble du marché. Mais en rendez-vous, un client demande rarement le prix médian du département : il veut savoir ce que vaut une maison à Betton ou un appartement à Saint-Malo. Les conseillers ont besoin d'un tableau de bord qu'ils peuvent filtrer eux-mêmes, par commune, type de bien, surface et période, sans repasser par un analyste.
+
+## Compétences
+* Traduire un besoin métier en indicateurs et en maquette
+* Préparer les données avec Power Query et construire un modèle en étoile
+* Écrire des mesures DAX (médiane, évolution annuelle, comparaison au département)
+* Concevoir un dashboard interactif pour des utilisateurs non techniques
+* Contrôler les résultats en les comparant à ceux du projet 2
+
+## Outils
+Power BI Desktop, Power Query, DAX
